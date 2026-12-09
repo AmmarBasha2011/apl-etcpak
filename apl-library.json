@@ -1,20 +1,20 @@
 {
-  "name": "etcpak",
-  "package": "etcpak",
-  "version": "1.0.0",
-  "title": "مكتبة etcpak — مكتبة etcpak للغة APL للغة APL",
-  "description": "مكتبة etcpak للغة APL. كلمات عربية للغة APL تلف حزمة etcpak.",
-  "entry": "etcpak_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "etcpak"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "etcpak"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-etcpak"
+ "name": "etcpak",
+ "package": "etcpak",
+ "version": "1.0.0",
+ "title": "مكتبة etcpak للغة APL",
+ "description": "مكتبة etcpak للغة APL. كلمات عربية للغة APL تلف حزمة etcpak.",
+ "entry": "etcpak_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "etcpak"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "etcpak"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-etcpak"
 }
