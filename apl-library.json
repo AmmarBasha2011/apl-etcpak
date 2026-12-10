@@ -3,7 +3,7 @@
  "package": "etcpak",
  "version": "1.0.0",
  "title": "مكتبة etcpak للغة APL",
- "description": "مكتبة etcpak للغة APL. كلمات عربية للغة APL تلف حزمة etcpak.",
+ "description": "ضغط القوام بأسماء عربية: معاملات BC7 وأوزانها الحسية.",
  "entry": "etcpak_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
